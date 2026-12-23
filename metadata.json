@@ -1,6 +1,6 @@
 {
-  "name": "",
-  "description": "",
+  "name": "Kutubxona",
+  "description": "Dark Luxury raqamli kutubxona: o'zbek kitoblari katalogi, PDF o'quvchi, band qilish, savat, sevimlilar va admin boshqaruvi.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
